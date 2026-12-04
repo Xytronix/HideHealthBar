@@ -4,9 +4,9 @@ Server-side Hytale mod that hides entity health bars and combat text, separately
 
 ## Install
 
-Requires Hytale Server 0.7.7 or a later 0.7 release. For Hytale 0.8 pre-releases use the `pre-release` branch.
+Requires Hytale Server 0.7.7 or a later 0.7 release, or Hytale 0.8.0-pre.6 or a later 0.8 release. The same jar runs on both.
 
-Put `HideHealthBar-1.1.2.jar` in the server's `mods` folder. To build it yourself, run `mvn clean verify` (JDK 25, Maven 3.9+).
+Put `HideHealthBar-1.1.3.jar` in the server's `mods` folder. To build it yourself, run `mvn clean verify` (JDK 25, Maven 3.9+). The build compiles against Hytale 0.8.0-pre.8 and runs the tests against both 0.8.0-pre.8 and 0.7.7.
 
 ## Configuration
 
@@ -25,7 +25,7 @@ Only the entity UI is hidden. Health, damage and the player's own HUD are unchan
 
 ## Commands
 
-`/hhb` is short for `/hidehealthbar`.
+`/hhb` is short for `/hidehealthbar`. Commands require `xytronix.hide_healthbar.command.hidehealthbar` plus the subcommand node (`status`, `toggle`, `reload`).
 
 - `/hhb status`
 - `/hhb toggle <players|npcs> <healthbar|damage|all>`
