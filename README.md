@@ -6,7 +6,7 @@ Server-side Hytale mod that hides entity health bars and combat text, separately
 
 Requires Hytale Server 0.8.0 or a later 0.8 release, or Hytale 0.9.0-pre.1 or a later 0.9 pre-release. The same jar runs on both.
 
-Put `HideHealthBar-1.1.3-beta.1.jar` in the server's `mods` folder. To build it yourself, run `mvn clean verify` (JDK 27, Maven 3.9+). The build compiles against Hytale 0.9.0-pre.1 for Java 25 and runs the tests against both 0.9.0-pre.1 and 0.8.0.
+Put `HideHealthBar-1.1.4.jar` in the server's `mods` folder. To build it yourself, run `mvn clean verify` (JDK 27, Maven 3.9+). The build compiles against Hytale 0.9.0-pre.1 for Java 25 and runs the tests against both 0.9.0-pre.1 and 0.8.0.
 
 ## Configuration
 
