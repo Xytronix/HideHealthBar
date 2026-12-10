@@ -14,7 +14,7 @@ import xytronix.config.HideHealthBarConfig;
 
 class CompatibilityTest {
     @Test
-    void manifestMatchesBuildAndAccepts077AndPreReleasesFrom080Pre6() throws Exception {
+    void manifestMatchesBuildAndAccepts080AndPreReleasesFrom090Pre1() throws Exception {
         try (var stream = getClass().getResourceAsStream("/manifest.json")) {
             assertNotNull(stream);
             var manifest = JsonParser.parseReader(new InputStreamReader(stream, StandardCharsets.UTF_8))
@@ -26,14 +26,13 @@ class CompatibilityTest {
             assertEquals("Hide HealthBar", manifest.get("Name").getAsString());
             assertEquals(HideHealthBar.class.getName(), manifest.get("Main").getAsString());
             var range = SemverRange.fromString(manifest.get("ServerVersion").getAsString());
-            assertTrue(range.satisfies(Semver.fromString("0.7.7")));
-            assertTrue(range.satisfies(Semver.fromString("0.7.8")));
-            assertTrue(range.satisfies(Semver.fromString("0.8.0-pre.6")));
-            assertTrue(range.satisfies(Semver.fromString("0.8.0-pre.8")));
             assertTrue(range.satisfies(Semver.fromString("0.8.0")));
-            assertFalse(range.satisfies(Semver.fromString("0.7.6")));
-            assertFalse(range.satisfies(Semver.fromString("0.8.0-pre.5")));
-            assertFalse(range.satisfies(Semver.fromString("0.9.0")));
+            assertTrue(range.satisfies(Semver.fromString("0.8.1")));
+            assertTrue(range.satisfies(Semver.fromString("0.9.0-pre.1")));
+            assertTrue(range.satisfies(Semver.fromString("0.9.0")));
+            assertFalse(range.satisfies(Semver.fromString("0.7.7")));
+            assertFalse(range.satisfies(Semver.fromString("0.8.0-pre.8")));
+            assertFalse(range.satisfies(Semver.fromString("0.10.0")));
         }
     }
 
