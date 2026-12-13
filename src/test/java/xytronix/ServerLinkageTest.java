@@ -26,8 +26,8 @@ import org.junit.jupiter.api.Test;
 
 /**
  * Resolves every Hytale class, method and field the mod's compiled classes reference against the server jar on the
- * test classpath. The build runs it once against 0.9.0-pre.1 and once against 0.8.0, so a reference that exists on only
- * one line fails the build even when no other test executes it. There are no allowed gaps: the 0.8
+ * test classpath. The build runs it once against the pre-release and once against the release, so a reference that
+ * exists on only one line fails the build even when no other test executes it. There are no allowed gaps: the 0.8
  * {@code NPCComponent} is looked up by name and never appears as a class reference.
  */
 class ServerLinkageTest {

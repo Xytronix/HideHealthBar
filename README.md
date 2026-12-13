@@ -8,7 +8,7 @@ Download it on [CurseForge](https://www.curseforge.com/hytale/mods/hide-healthba
 
 Requires Hytale Server 0.8.0 or a later 0.8 release, or Hytale 0.9.0-pre.1 or a later 0.9 pre-release. The same jar runs on both.
 
-Put `HideHealthBar-1.1.4.jar` in the server's `mods` folder. To build it yourself, run `mvn clean verify` (JDK 27, Maven 3.9+). The build compiles against Hytale 0.9.0-pre.1 for Java 25 and runs the tests against both 0.9.0-pre.1 and 0.8.0.
+Put `HideHealthBar-1.1.4.jar` in the server's `mods` folder. To build it yourself, run `./hytale-mvn clean verify` (JDK 27, Maven 3.9+, curl). It compiles for Java 25 against the newest Hytale pre-release from Hytale Maven and runs the tests against both that and the newest release. The jar records both in `META-INF/MANIFEST.MF` as `Hytale-Pre-Release` and `Hytale-Release`; to reproduce a build, set `HYTALE_RELEASE` and `HYTALE_PRE_RELEASE` to those versions.
 
 ## Configuration
 
