@@ -2,6 +2,8 @@
 
 Server-side Hytale mod that hides entity health bars and combat text, separately for players and NPCs.
 
+Download it on [CurseForge](https://www.curseforge.com/hytale/mods/hide-healthbar).
+
 ## Install
 
 Requires Hytale Server 0.8.0 or a later 0.8 release, or Hytale 0.9.0-pre.1 or a later 0.9 pre-release. The same jar runs on both.
