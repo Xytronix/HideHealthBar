@@ -37,6 +37,10 @@ Only the entity UI is hidden. Health, damage and the player's own HUD are unchan
 
 Changes apply to entities as they load. Restart to apply them to every entity.
 
+## Building
+
+Run `./hytale-mvn clean verify` with JDK 27, Maven 3.9+ and curl. It builds against the newest Hytale pre-release and tests against both that and the newest release. The JAR records both in `META-INF/MANIFEST.MF` as `Hytale-Pre-Release` and `Hytale-Release`. To reproduce a build, set `HYTALE_RELEASE` and `HYTALE_PRE_RELEASE` to those versions.
+
 ## License
 
 [MIT](LICENSE).
